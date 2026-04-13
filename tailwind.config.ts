@@ -9,16 +9,17 @@ const config = {
   theme: {
     extend: {
       colors: {
-        porcelain: "#FFFCFB",
-        pearl: "#F7F7F8",
-        cloud: "#FAFAFB",
-        mist: "#ECEEF0",
-        line: "#E2E3E6",
-        charcoal: "#0D0D0F",
-        graphite: "#343033",
+        porcelain: "#F5EDE6",
+        pearl: "#FBF7F2",
+        cloud: "#FFFDF9",
+        mist: "#E8DED4",
+        line: "#D8CABD",
+        charcoal: "#0B0B0B",
+        graphite: "#312D2A",
         blush: "#E8A7B0",
         rose: "#C66F7F",
-        gold: "#C9A646"
+        gold: "#C8A96A",
+        krishna: "#2B5B8C"
       },
       fontFamily: {
         sans: [
@@ -36,9 +37,9 @@ const config = {
         ]
       },
       boxShadow: {
-        float: "0 22px 60px rgba(13, 13, 15, 0.22)",
-        card: "0 18px 50px rgba(13, 13, 15, 0.10)",
-        sheet: "0 -28px 80px rgba(13, 13, 15, 0.24)"
+        float: "0 24px 70px rgba(11, 11, 11, 0.28)",
+        card: "0 20px 55px rgba(11, 11, 11, 0.14)",
+        sheet: "0 -30px 90px rgba(11, 11, 11, 0.28)"
       }
     }
   },

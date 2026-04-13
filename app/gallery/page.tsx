@@ -7,7 +7,7 @@ export default function GalleryPage() {
     <div className="space-y-6 pt-2">
       <p className="text-xs font-semibold uppercase text-gold">Gallery</p>
       <h1 className="font-display text-4xl font-semibold leading-tight text-charcoal sm:text-5xl">
-        Bridal moments, transformations, and salon details.
+        Beauty, tailoring, and graceful salon details.
       </h1>
       <div className="grid gap-4 sm:grid-cols-2">
         {[
@@ -18,7 +18,7 @@ export default function GalleryPage() {
         ].map((image) => (
           <div
             key={image}
-            className="min-h-64 rounded-lg border border-line bg-cover bg-center shadow-card"
+            className="min-h-64 rounded-2xl border border-line bg-cover bg-center shadow-card"
             style={{ backgroundImage: `url(${image})` }}
           />
         ))}

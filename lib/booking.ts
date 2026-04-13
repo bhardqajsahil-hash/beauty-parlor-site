@@ -4,8 +4,8 @@ export type BookingService = {
   price?: string;
 };
 
-const salonName = "The Glow Room Hamirpur";
-const fallbackPhoneNumber = "919876543210";
+const salonName = "BAL GOPAL Beauty Parlour";
+const fallbackPhoneNumber = "918289099723";
 
 function sanitizePhoneNumber(phoneNumber: string) {
   return phoneNumber.replace(/[^\d]/g, "");
@@ -30,7 +30,7 @@ function formatServicesForMessage(services: BookingService[]) {
 export function buildWhatsAppBookingUrl(services: BookingService[]) {
   const phoneNumber = sanitizePhoneNumber(process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? fallbackPhoneNumber);
   const serviceText = formatServicesForMessage(services);
-  const message = `Hi, I am interested in booking ${serviceText} at ${salonName}, Hamirpur. My preferred date and time is:`;
+  const message = `Hi I want to book an appointment for ${serviceText} at ${salonName}, Zirakpur.`;
 
   return `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 }

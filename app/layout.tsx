@@ -21,25 +21,26 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "The Glow Room Hamirpur | Premium Beauty Parlor in Himachal Pradesh",
-    template: "%s | The Glow Room Hamirpur"
+    default: "BAL GOPAL Beauty Parlour | Zirakpur, Chandigarh",
+    template: "%s | BAL GOPAL Beauty Parlour"
   },
   description:
-    "Book bridal makeup, facials, hair care, nails, and glow rituals at The Glow Room, a premium beauty parlor in Hamirpur, Himachal Pradesh.",
+    "Book premium beauty services, bridal makeup, facials, waxing, smoothing, stitching, and alterations at BAL GOPAL Beauty Parlour in Zirakpur, Chandigarh.",
   keywords: [
-    "beauty parlor Hamirpur",
-    "salon in Hamirpur Himachal Pradesh",
-    "bridal makeup Hamirpur",
-    "facial Hamirpur",
-    "hair spa Hamirpur",
-    "beauty services Hamirpur HP"
+    "BAL GOPAL Beauty Parlour",
+    "beauty parlour Zirakpur",
+    "salon in Chandigarh",
+    "bridal makeup Zirakpur",
+    "facial Zirakpur",
+    "tailoring services Zirakpur",
+    "stitching alterations Chandigarh"
   ],
   openGraph: {
-    title: "The Glow Room Hamirpur",
+    title: "BAL GOPAL Beauty Parlour",
     description:
-      "Premium bridal makeup, facials, hair care, nails, and beauty rituals in Hamirpur, Himachal Pradesh.",
+      "Premium beauty and tailoring services in Zirakpur, Chandigarh.",
     url: siteUrl,
-    siteName: "The Glow Room Hamirpur",
+    siteName: "BAL GOPAL Beauty Parlour",
     locale: "en_IN",
     type: "website"
   }
@@ -49,7 +50,7 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",
-  themeColor: "#FBFCFB"
+  themeColor: "#0B0B0B"
 };
 
 export default function RootLayout({

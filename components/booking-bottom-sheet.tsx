@@ -55,7 +55,7 @@ export function BookingBottomSheet({ open, onOpenChange }: BookingBottomSheetPro
             role="dialog"
             aria-modal="true"
             aria-labelledby="booking-sheet-title"
-            className="fixed inset-x-0 bottom-0 z-50 mx-auto max-h-[88vh] max-w-xl overflow-hidden rounded-t-lg border border-porcelain/70 bg-porcelain/94 shadow-sheet backdrop-blur-xl"
+            className="fixed inset-x-0 bottom-0 z-50 mx-auto max-h-[88vh] max-w-xl overflow-hidden rounded-t-[2rem] border border-porcelain/70 bg-porcelain/94 shadow-sheet backdrop-blur-xl"
             initial={{ y: "100%" }}
             animate={{ y: 0 }}
             exit={{ y: "100%" }}
@@ -86,7 +86,7 @@ export function BookingBottomSheet({ open, onOpenChange }: BookingBottomSheetPro
                 type="button"
                 aria-label="Close"
                 onClick={() => onOpenChange(false)}
-                className="rounded-lg border border-line bg-pearl p-2 text-charcoal transition hover:bg-mist focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                className="rounded-2xl border border-line bg-pearl p-2 text-charcoal transition hover:bg-mist focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
               >
                 <X size={18} aria-hidden="true" />
               </button>
@@ -98,7 +98,7 @@ export function BookingBottomSheet({ open, onOpenChange }: BookingBottomSheetPro
                   {selectedServices.map((service) => (
                     <li
                       key={service.id}
-                      className="flex items-center justify-between gap-3 rounded-lg border border-line bg-pearl px-3 py-3 shadow-card"
+                      className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-pearl px-3 py-3 shadow-card"
                     >
                       <div>
                         <p className="text-sm font-semibold text-charcoal">{service.title}</p>
@@ -108,7 +108,7 @@ export function BookingBottomSheet({ open, onOpenChange }: BookingBottomSheetPro
                         type="button"
                         aria-label={`Remove ${service.title}`}
                         onClick={() => removeService(service.id)}
-                        className="rounded-lg p-2 text-graphite transition hover:bg-mist hover:text-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                        className="rounded-2xl p-2 text-graphite transition hover:bg-mist hover:text-charcoal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
                       >
                         <Trash2 size={17} aria-hidden="true" />
                       </button>
@@ -116,7 +116,7 @@ export function BookingBottomSheet({ open, onOpenChange }: BookingBottomSheetPro
                   ))}
                 </ul>
               ) : (
-                <div className="rounded-lg border border-dashed border-line bg-pearl px-4 py-5">
+                <div className="rounded-2xl border border-dashed border-line bg-pearl px-4 py-5">
                   <p className="text-sm font-semibold text-charcoal">No services selected yet</p>
                   <p className="mt-2 text-sm leading-6 text-graphite">
                     You can still start a WhatsApp booking and share your preferred service in chat.
@@ -130,7 +130,7 @@ export function BookingBottomSheet({ open, onOpenChange }: BookingBottomSheetPro
                 <button
                   type="button"
                   onClick={clearServices}
-                  className="rounded-lg border border-line bg-pearl px-3 py-3 text-sm font-bold text-charcoal transition hover:bg-mist focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
+                  className="rounded-2xl border border-line bg-pearl px-3 py-3 text-sm font-bold text-charcoal transition hover:bg-mist focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold"
                 >
                   Clear
                 </button>
@@ -139,7 +139,7 @@ export function BookingBottomSheet({ open, onOpenChange }: BookingBottomSheetPro
                   target="_blank"
                   rel="noreferrer"
                   onClick={() => onOpenChange(false)}
-                  className="inline-flex items-center justify-center gap-2 rounded-lg bg-charcoal px-3 py-3 text-sm font-semibold text-porcelain transition hover:bg-graphite focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-porcelain"
+                  className="inline-flex items-center justify-center gap-2 rounded-2xl bg-charcoal px-3 py-3 text-sm font-semibold text-white transition hover:bg-black focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-porcelain"
                 >
                   <MessageCircle size={18} aria-hidden="true" />
                   Confirm via WhatsApp

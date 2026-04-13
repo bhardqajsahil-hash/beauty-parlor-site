@@ -21,17 +21,17 @@ export function AppShell({ children }: { children: ReactNode }) {
         <header className="hidden border-b border-line/70 bg-porcelain/78 shadow-[0_10px_40px_rgba(13,13,15,0.06)] backdrop-blur-xl md:sticky md:top-0 md:z-30 md:block">
           <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
             <Link href="/" className="flex items-center gap-2 text-sm font-semibold text-charcoal">
-              <span className="grid size-8 place-items-center rounded-lg bg-charcoal text-porcelain shadow-card">
+              <span className="grid size-8 place-items-center rounded-2xl bg-charcoal text-gold shadow-card">
                 <Sparkles size={16} aria-hidden="true" />
               </span>
-              The Glow Room Hamirpur
+              BAL GOPAL Beauty Parlour
             </Link>
             <div className="flex items-center gap-1">
               {desktopLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className="rounded-lg px-3 py-2 text-sm font-semibold text-graphite transition hover:bg-pearl hover:text-charcoal"
+                  className="rounded-2xl px-3 py-2 text-sm font-semibold text-graphite transition hover:bg-pearl hover:text-charcoal"
                 >
                   {link.label}
                 </Link>
